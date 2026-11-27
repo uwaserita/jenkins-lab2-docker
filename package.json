@@ -1,0 +1,12 @@
+{
+  "name": "task-app",
+  "version": "1.0.0",
+  "description": "Simple Task List web app for the DevOps practical labs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test test.js",
+    "build": "node --check app.js && node --check tasks.js && echo Build OK"
+  },
+  "license": "ISC"
+}
